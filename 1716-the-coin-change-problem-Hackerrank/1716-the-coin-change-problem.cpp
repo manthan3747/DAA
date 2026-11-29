@@ -1,7 +1,3 @@
-
-#include <bits/stdc++.h>
-using namespace std;
-
 int main()
 {
     int n, m;
@@ -30,7 +26,6 @@ int main()
 
     return 0;
 }
-
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
